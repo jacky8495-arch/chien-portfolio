@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>平面作品 — 謙謙影像</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo">
+      謙謙影像
+      <span>Visual Works</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">關於我</a></li>
+      <li><a href="motion.html">動態作品</a></li>
+      <li><a href="short.html">短影音</a></li>
+      <li><a href="print.html" style="color:var(--color-text);">平面作品</a></li>
+      <li><a href="index.html#contact">聯絡</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <span class="mobile-nav-close" id="mobileClose">✕</span>
+    <a href="index.html#about">關於我</a>
+    <a href="motion.html">動態作品</a>
+    <a href="short.html">短影音</a>
+    <a href="print.html">平面作品</a>
+    <a href="index.html#contact">聯絡</a>
+  </div>
+
+  <!-- ===== Page Hero ===== -->
+  <div class="page-hero">
+    <a class="page-back" href="index.html">返回首頁</a>
+    <p class="page-hero-label">Photography</p>
+    <h1>平面作品</h1>
+    <p>以平面攝影記錄品牌精神，涵蓋酒類、酒吧活動、KOL業配與空間家具等類型。</p>
+  </div>
+
+  <!-- ===== Accordion ===== -->
+  <div class="accordion-section">
+
+    <!-- 1. 酒類平面作品 -->
+    <div class="accordion-item" id="acc-print-1">
+      <div class="accordion-header" onclick="toggleAccordion('acc-print-1')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">01 · Alcohol Photography</div>
+          <div class="accordion-title">酒類平面作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-print-1">
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-alcohol.jpg" alt="酒類平面作品範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>酒類商品靜物攝影，品牌宣傳圖像製作。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 酒吧客座活動平面作品 -->
+    <div class="accordion-item" id="acc-print-2">
+      <div class="accordion-header" onclick="toggleAccordion('acc-print-2')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">02 · Bar Guest Event</div>
+          <div class="accordion-title">酒吧客座活動平面作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-print-2">
+          <a class="work-card" href="https://www.instagram.com/baryochien/" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-interview.jpg" alt="酒吧客座活動平面範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例酒吧</div>
+              <h4>作品標題（範例）</h4>
+              <p>酒吧客座活動紀錄與視覺形象攝影。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. KOL業配平面作品 -->
+    <div class="accordion-item" id="acc-print-3">
+      <div class="accordion-header" onclick="toggleAccordion('acc-print-3')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">03 · KOL Collaboration</div>
+          <div class="accordion-title">KOL 業配平面作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-print-3">
+          <!-- 尚無作品 -->
+        </div>
+        <div class="empty-state">
+          <p>— 作品即將上線 —</p>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. 空間/家具平面作品 -->
+    <div class="accordion-item" id="acc-print-4">
+      <div class="accordion-header" onclick="toggleAccordion('acc-print-4')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">04 · Space & Furniture</div>
+          <div class="accordion-title">空間 / 家具平面作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-print-4">
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/hero-space.jpg" alt="空間家具平面作品範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>空間攝影與家具形象拍攝，展現質感與生活美學。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /accordion-section -->
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-logo">謙謙影像</div>
+    <p class="footer-copy">© 2024 Wei Yu-Chien · All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', () =>
+      document.getElementById('mobileNav').classList.add('open'));
+    document.getElementById('mobileClose').addEventListener('click', () =>
+      document.getElementById('mobileNav').classList.remove('open'));
+
+    function toggleAccordion(id) {
+      const item = document.getElementById(id);
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('open'));
+      if (!isOpen) {
+        item.classList.add('open');
+        setTimeout(() => item.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+      }
+    }
+  </script>
+</body>
+</html>

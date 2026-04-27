@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>短影音作品 — 謙謙影像</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo">
+      謙謙影像
+      <span>Visual Works</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">關於我</a></li>
+      <li><a href="motion.html">動態作品</a></li>
+      <li><a href="short.html" style="color:var(--color-text);">短影音</a></li>
+      <li><a href="print.html">平面作品</a></li>
+      <li><a href="index.html#contact">聯絡</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <span class="mobile-nav-close" id="mobileClose">✕</span>
+    <a href="index.html#about">關於我</a>
+    <a href="motion.html">動態作品</a>
+    <a href="short.html">短影音</a>
+    <a href="print.html">平面作品</a>
+    <a href="index.html#contact">聯絡</a>
+  </div>
+
+  <!-- ===== Page Hero ===== -->
+  <div class="page-hero">
+    <a class="page-back" href="index.html">返回首頁</a>
+    <p class="page-hero-label">Short Video</p>
+    <h1>短影音作品</h1>
+    <p>針對各大社群平台設計的短影音內容，涵蓋活動紀錄、品牌行銷、KOL業配及多元類型。</p>
+  </div>
+
+  <!-- ===== Accordion ===== -->
+  <div class="accordion-section">
+
+    <!-- 1. 活動紀錄短影音 -->
+    <div class="accordion-item" id="acc-short-1">
+      <div class="accordion-header" onclick="toggleAccordion('acc-short-1')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">01 · Event Reel</div>
+          <div class="accordion-title">活動紀錄短影音</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-short-1">
+          <a class="work-card" href="https://www.instagram.com/baryochien/" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-interview.jpg" alt="活動紀錄短影音範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例活動</div>
+              <h4>作品標題（範例）</h4>
+              <p>活動現場紀錄剪輯，適合社群快速傳播。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 創意行銷短影音 -->
+    <div class="accordion-item" id="acc-short-2">
+      <div class="accordion-header" onclick="toggleAccordion('acc-short-2')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">02 · Creative Marketing</div>
+          <div class="accordion-title">創意行銷短影音</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-short-2">
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-mv.jpg" alt="創意行銷短影音範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>品牌創意概念影片，結合視覺創意與行銷訴求。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. 酒類短影音 -->
+    <div class="accordion-item" id="acc-short-3">
+      <div class="accordion-header" onclick="toggleAccordion('acc-short-3')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">03 · Alcohol Reel</div>
+          <div class="accordion-title">酒類短影音</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-short-3">
+          <a class="work-card" href="https://www.instagram.com/baryochien/" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-alcohol.jpg" alt="酒類短影音範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>酒類品牌短影音內容，調酒示範、品牌形象、社群貼文。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. 餐飲創意類型短影音 -->
+    <div class="accordion-item" id="acc-short-4">
+      <div class="accordion-header" onclick="toggleAccordion('acc-short-4')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">04 · F&B Creative</div>
+          <div class="accordion-title">餐飲創意類型短影音</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-short-4">
+          <!-- 尚無作品 -->
+        </div>
+        <div class="empty-state">
+          <p>— 作品即將上線 —</p>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. KOL業配短影音 -->
+    <div class="accordion-item" id="acc-short-5">
+      <div class="accordion-header" onclick="toggleAccordion('acc-short-5')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">05 · KOL Sponsored</div>
+          <div class="accordion-title">KOL 業配短影音</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-short-5">
+          <!-- 尚無作品 -->
+        </div>
+        <div class="empty-state">
+          <p>— 作品即將上線 —</p>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. 產品類型短影音 -->
+    <div class="accordion-item" id="acc-short-6">
+      <div class="accordion-header" onclick="toggleAccordion('acc-short-6')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">06 · Product Reel</div>
+          <div class="accordion-title">產品類型短影音</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-short-6">
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-product.jpg" alt="產品類型短影音範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>產品開箱、功能展示、電商廣告短片。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /accordion-section -->
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-logo">謙謙影像</div>
+    <p class="footer-copy">© 2024 Wei Yu-Chien · All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', () =>
+      document.getElementById('mobileNav').classList.add('open'));
+    document.getElementById('mobileClose').addEventListener('click', () =>
+      document.getElementById('mobileNav').classList.remove('open'));
+
+    function toggleAccordion(id) {
+      const item = document.getElementById(id);
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('open'));
+      if (!isOpen) {
+        item.classList.add('open');
+        setTimeout(() => item.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 100);
+      }
+    }
+  </script>
+</body>
+</html>

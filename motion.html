@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>動態作品 — 謙謙影像</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav-logo">
+      謙謙影像
+      <span>Visual Works</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">關於我</a></li>
+      <li><a href="motion.html" style="color:var(--color-text);">動態作品</a></li>
+      <li><a href="short.html">短影音</a></li>
+      <li><a href="print.html">平面作品</a></li>
+      <li><a href="index.html#contact">聯絡</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <span class="mobile-nav-close" id="mobileClose">✕</span>
+    <a href="index.html#about">關於我</a>
+    <a href="motion.html">動態作品</a>
+    <a href="short.html">短影音</a>
+    <a href="print.html">平面作品</a>
+    <a href="index.html#contact">聯絡</a>
+  </div>
+
+  <!-- ===== Page Hero ===== -->
+  <div class="page-hero">
+    <a class="page-back" href="index.html">返回首頁</a>
+    <p class="page-hero-label">Motion Works</p>
+    <h1>動態作品</h1>
+    <p>涵蓋酒類、產品、空間品牌、活動紀錄、訪談及 MV 製作，以細膩影像語言呈現每個品牌的核心。</p>
+  </div>
+
+  <!-- ===== Accordion ===== -->
+  <div class="accordion-section">
+
+    <!-- 1. 酒類動態作品 -->
+    <div class="accordion-item" id="acc-motion-1">
+      <div class="accordion-header" onclick="toggleAccordion('acc-motion-1')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">01 · Alcohol</div>
+          <div class="accordion-title">酒類動態作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-motion-1">
+          <!-- 範例作品卡 — 複製此區塊新增作品 -->
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-alcohol.jpg" alt="酒類動態作品範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>點擊可連結至影片或作品頁面，替換照片與文字後即完成。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+          <!-- ▲ 複製上方 <a class="work-card"> ... </a> 新增更多作品 ▲ -->
+        </div>
+        <div class="add-work-hint">
+          <p>
+            複製 <code>&lt;a class="work-card"&gt;...&lt;/a&gt;</code> 區塊貼入 <code>#list-motion-1</code> 即可新增作品。<br/>
+            替換 <code>href</code>（連結）、<code>src</code>（封面圖）、年份、品牌名稱、標題、說明文字。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 產品動態作品 -->
+    <div class="accordion-item" id="acc-motion-2">
+      <div class="accordion-header" onclick="toggleAccordion('acc-motion-2')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">02 · Product</div>
+          <div class="accordion-title">產品動態作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-motion-2">
+
+          <!-- 作品 1：有肉 SUCCULAND × MUME 聯名月餅禮盒 -->
+          <a class="work-card" href="https://youtu.be/tFOKA8Z7p38?si=5_HXObslaleuRSpc" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_1.jpg" alt="有肉 SUCCULAND × MUME Green in Twilight 聯名月餅禮盒形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">有肉 SUCCULAND × MUME</div>
+              <h4>Green in Twilight｜聯名月餅禮盒形象影片</h4>
+              <p>品牌聯名禮盒動態拍攝，以冷冽岩石與幾何造型禮盒相互呼應，簡約冷色調精準傳遞兩大品牌的優雅質感與細膩美學。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 2：有肉 SUCCULAND 台北大安植物店 -->
+          <a class="work-card" href="https://youtu.be/3xkO_G630Ew?si=tKK82cVM7STbFgJk" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_2.jpg" alt="有肉 SUCCULAND 台北大安植物店品牌形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">有肉 SUCCULAND</div>
+              <h4>位於台北大安的植物店｜品牌形象影片</h4>
+              <p>植物店空間形象拍攝，以自然光線與多肉植物的豐富層次記錄人與植物共處的靜謐時光，呈現「讓植物自然地融入城市」的品牌信念。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 3：有肉 SUCCULAND × Pokémon 聯名植栽 -->
+          <a class="work-card" href="https://youtu.be/LSKGHV-TCb8?si=3JyKr4thxevrhPBN" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_3.jpg" alt="有肉 SUCCULAND × Pokémon 寶可夢官方授權植栽聯名產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">有肉 SUCCULAND × Pokémon</div>
+              <h4>寶可夢官方授權植栽｜聯名產品形象影片</h4>
+              <p>植栽藝術與寶可夢造型結合的聯名產品動態拍攝，溫暖光線與細膩鏡頭語言勾勒出每個授權盆器的療癒氛圍與設計巧思。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 4：禧元堂 乾燕窩系列 -->
+          <a class="work-card" href="https://drive.google.com/file/d/1RHwz_UA_Bc50hyEPldcPmd8l5toTmUuZ/view?usp=drive_link" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_4.png" alt="禧元堂乾燕窩系列品牌形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">禧元堂</div>
+              <h4>乾燕窩系列｜品牌形象影片</h4>
+              <p>老字號燕窩品牌動態影像製作，深紅色典雅視覺基調搭配質感產品特寫，沉穩呈現品牌對傳統滋補工藝的深厚堅持。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 5：天天 Everyday Mask 平面口罩 -->
+          <a class="work-card" href="https://youtu.be/oGcCRMW92gM?si=s-C7Ecf-GL1iUuzR" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_5.png" alt="天天 Everyday Mask 戴上天天口罩讓生活透透氣產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">天天 Everyday Mask</div>
+              <h4>戴上天天口罩｜讓生活透透氣</h4>
+              <p>口罩產品形象動態拍攝，以植物意象與柔和自然光線為視覺語言，清新氛圍傳遞品牌「舒適口罩第一品牌」的品質主張。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 6：天天自然 V 口罩 -->
+          <a class="work-card" href="https://youtu.be/P880NTOQZJw?si=_61gCfH5HRslwST5" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_6.png" alt="天天自然V口罩是最可愛的狀態產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">天天 Everyday Mask</div>
+              <h4>天天自然V｜是最可愛的狀態</h4>
+              <p>天天自然 V 口罩形象影片，以晴空藍天與輕盈視覺語言展現專為亞洲臉型設計的 V 型剪裁，自信美感融入每日生活。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 7：百潔 PERCENT 廚房重污清潔液 -->
+          <a class="work-card" href="https://youtu.be/aBanYT0ax6Y?si=kyd8tyfWihKoNECi" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_7.jpg" alt="百潔 PERCENT 廚房重污清潔液 KITCHEN CLEANER 產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">百潔 PERCENT</div>
+              <h4>廚房重污清潔液｜KITCHEN CLEANER</h4>
+              <p>廚房場景產品形象動態拍攝，俐落白色空間搭配清潔動作特寫，傳遞品牌天然無毒配方對居家細節品質的極致講究。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 8：百潔 PERCENT 碗盤清潔液 -->
+          <a class="work-card" href="https://youtu.be/csmdkRzDShQ?si=yKumDB3gY9v2knwr" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_8.jpg" alt="百潔 PERCENT 碗盤清潔液 DISH WASH 產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">百潔 PERCENT</div>
+              <h4>碗盤清潔液｜DISH WASH</h4>
+              <p>廚房流理台場景產品動態拍攝，溫潤光線搭配自然質感道具，呈現天然植物萃取配方帶來的純粹澄淨洗滌體驗。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 9：百潔 PERCENT 地板清潔液 -->
+          <a class="work-card" href="https://youtu.be/jDqgGoxKzR8?si=cVBf7kuLZDPcYB6G" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_9.jpg" alt="百潔 PERCENT 地板清潔液 FLOOR WASH 產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">百潔 PERCENT</div>
+              <h4>地板清潔液｜FLOOR WASH</h4>
+              <p>居家空間場景產品形象拍攝，木質暖調與簡約美學傳遞品牌對生活方式的純粹選擇，洋甘菊清香為清潔日常帶來舒適溫潤。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 10：百潔 PERCENT DUST ROLLER -->
+          <a class="work-card" href="https://youtu.be/9P57io8J0jc?si=X2R-Xa9c34CYNsc-" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_10.jpg" alt="百潔 PERCENT DUST ROLLER 折疊式除塵滾輪產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">百潔 PERCENT</div>
+              <h4>DUST ROLLER｜折疊式除塵滾輪</h4>
+              <p>產品功能形象動態拍攝，以高速慢動作捕捉細微塵屑被吸附的瞬間，生動展現超寬拖面的強效黏附力與精緻設計細節。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 11：百潔 PERCENT SPINMOP -->
+          <a class="work-card" href="https://youtu.be/vQ9-QC_ZDkQ?si=MoTJmSH8GxTQgCNf" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_11.jpg" alt="百潔 PERCENT SPINMOP 淨污分離高效旋轉拖把產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">百潔 PERCENT</div>
+              <h4>SPINMOP｜淨污分離高效旋轉拖把</h4>
+              <p>生活場景產品形象動態拍攝，明亮通透空間搭配使用情境演示，展現免手洗高效旋轉拖把讓居家清潔化繁為簡的生活提案。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 12：IRIS OHYAMA 廚房家電 -->
+          <a class="work-card" href="https://drive.google.com/file/d/1tP6JJ5gZSBW4mWDlG-t9vS1plFpvatB0/view?usp=drive_link" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_12.png" alt="IRIS OHYAMA 廚房家電系列品牌形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">IRIS OHYAMA</div>
+              <h4>廚房家電系列｜品牌形象影片</h4>
+              <p>廚房家電場景形象拍攝，以現代居家廚房空間為舞台，真實生活感的影像語言呈現品牌對居家生活品質的精工細作。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+          <!-- 作品 13：Remiina REBIRTH 玻尿酸面膜 -->
+          <a class="work-card" href="https://drive.google.com/file/d/14S1cGvhusS0w20Fd-_eBfqGA82TIOjfW/view?usp=drive_link" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/product_13.png" alt="Remiina REBIRTH 玻尿酸極潤高效保溼凍齡膜產品形象影片">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">Remiina · REBIRTH</div>
+              <h4>玻尿酸極潤高效保溼凍齡膜｜產品形象影片</h4>
+              <p>保養品形象動態拍攝，以精緻靜物光影與低調奢華的視覺語言，展現品牌凍齡美學與玻尿酸高效保溼成分的頂級護膚承諾。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. 空間/品牌形象作品 -->
+    <div class="accordion-item" id="acc-motion-3">
+      <div class="accordion-header" onclick="toggleAccordion('acc-motion-3')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">03 · Space & Brand</div>
+          <div class="accordion-title">空間 / 品牌形象作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-motion-3">
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/hero-space.jpg" alt="空間品牌形象作品範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>空間攝影與品牌形象影片製作。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. 活動紀錄動態作品 -->
+    <div class="accordion-item" id="acc-motion-4">
+      <div class="accordion-header" onclick="toggleAccordion('acc-motion-4')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">04 · Event</div>
+          <div class="accordion-title">活動紀錄動態作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-motion-4">
+          <!-- 尚無作品時顯示空狀態 -->
+        </div>
+        <div class="empty-state">
+          <p>— 作品即將上線 —</p>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. 訪談類型作品 -->
+    <div class="accordion-item" id="acc-motion-5">
+      <div class="accordion-header" onclick="toggleAccordion('acc-motion-5')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">05 · Interview</div>
+          <div class="accordion-title">訪談類型作品</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-motion-5">
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-interview.jpg" alt="訪談類型作品範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例品牌</div>
+              <h4>作品標題（範例）</h4>
+              <p>訪談影片製作與人物紀錄。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. MV製作 -->
+    <div class="accordion-item" id="acc-motion-6">
+      <div class="accordion-header" onclick="toggleAccordion('acc-motion-6')">
+        <div class="accordion-title-wrap">
+          <div class="accordion-index">06 · MV</div>
+          <div class="accordion-title">MV 製作</div>
+        </div>
+        <div class="accordion-icon">+</div>
+      </div>
+      <div class="accordion-body">
+        <div class="works-list" id="list-motion-6">
+          <a class="work-card" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <div class="work-card-thumb">
+              <img src="images/cover-mv.jpg" alt="MV製作範例">
+              <div class="work-card-link-icon">↗</div>
+            </div>
+            <div class="work-card-meta">
+              <div class="year-brand">2024 · 範例藝人</div>
+              <h4>作品標題（範例）</h4>
+              <p>音樂影像製作，從前期企劃到後期剪輯。</p>
+            </div>
+            <div class="work-card-footer">
+              <span class="work-card-view">查看作品 →</span>
+            </div>
+          </a>
+        </div>
+        <div class="add-work-hint">
+          <p>複製作品卡區塊，替換連結、封面圖與文字即可新增作品。</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /accordion-section -->
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-logo">謙謙影像</div>
+    <p class="footer-copy">© 2024 Wei Yu-Chien · All Rights Reserved</p>
+  </footer>
+
+  <script>
+    /* Hamburger */
+    document.getElementById('hamburger').addEventListener('click', () =>
+      document.getElementById('mobileNav').classList.add('open'));
+    document.getElementById('mobileClose').addEventListener('click', () =>
+      document.getElementById('mobileNav').classList.remove('open'));
+
+    /* Accordion */
+    function toggleAccordion(id) {
+      const item = document.getElementById(id);
+      const isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('open'));
+      // Open clicked if was closed
+      if (!isOpen) {
+        item.classList.add('open');
+        setTimeout(() => {
+          item.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 100);
+      }
+    }
+
+    /* Scroll Reveal */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

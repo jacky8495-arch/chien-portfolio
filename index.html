@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>謙謙影像 — 動態 · 平面 · 品牌影像</title>
+  <meta name="description" content="謙謙影像｜動態攝影師 · 導演 魏祐謙。專注於酒類、產品、品牌形象、活動紀錄與短影音製作。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">
+      謙謙影像
+      <span>Visual Works</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">關於我</a></li>
+      <li><a href="motion.html">動態作品</a></li>
+      <li><a href="short.html">短影音</a></li>
+      <li><a href="print.html">平面作品</a></li>
+      <li><a href="#contact">聯絡</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="選單">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <span class="mobile-nav-close" id="mobileClose">✕</span>
+    <a href="#about" onclick="closeMobileNav()">關於我</a>
+    <a href="motion.html" onclick="closeMobileNav()">動態作品</a>
+    <a href="short.html" onclick="closeMobileNav()">短影音</a>
+    <a href="print.html" onclick="closeMobileNav()">平面作品</a>
+    <a href="#contact" onclick="closeMobileNav()">聯絡</a>
+  </div>
+
+  <!-- ===================================================
+       HERO — 左右分割・圖文並陳（版型 B）
+       ================================================= -->
+  <section class="hero-b" id="heroB">
+    <!-- Left: Text -->
+    <div class="hero-b-left">
+      <div class="hero-b-number">— 001</div>
+      <p class="hero-b-eyebrow">Filmmaker · Director · Photographer</p>
+      <h1 class="hero-b-title">
+        謙謙影像
+        <span class="line2">Visual Works</span>
+      </h1>
+      <p class="hero-b-desc">
+        動態攝影師 · 導演 魏祐謙<br/>
+        專注於酒類、產品、品牌形象<br/>
+        活動紀錄與短影音製作
+      </p>
+      <a class="hero-b-cta" href="#works">
+        瀏覽作品
+        <span class="hero-b-cta-arrow"></span>
+      </a>
+
+      <!-- Scroll hint -->
+      <div class="hero-b-scroll">
+        <div class="hero-b-scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="hero-b-right">
+      <img
+        class="hero-b-img"
+        src="images/hero-cover.jpg"
+        alt="謙謙影像作品集封面"
+      />
+      <div class="hero-b-img-caption">謙謙影像 · Visual Works</div>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section class="about-section" id="about">
+    <div class="about-grid max-w reveal">
+      <!-- Photo -->
+      <div class="about-photo-wrap">
+        <img src="images/about-photo.jpg" alt="魏祐謙 攝影師">
+        <p class="about-photo-caption">魏祐謙 · Filmmaker</p>
+      </div>
+      <!-- Content -->
+      <div class="about-content">
+        <p class="section-label">About</p>
+        <h2>動態攝影師<br/>暨導演</h2>
+        <div class="section-divider"></div>
+        <p>專注於品牌影像、產品動態、活動紀錄與短影音製作。以細膩的觀察力與一致的視覺語言，為每個品牌打造獨特的影像敘事。</p>
+        <p>YouTube 頻道從零到十五萬的經營經驗，深刻理解影像在不同平台的傳播邏輯，從拍攝到後製一手包辦。</p>
+        <div class="about-tags">
+          <span class="about-tag">SONY 系統</span>
+          <span class="about-tag">Final Cut Pro</span>
+          <span class="about-tag">DaVinci Resolve</span>
+          <span class="about-tag">CapCut</span>
+          <span class="about-tag">Lightroom</span>
+          <span class="about-tag">Photoshop</span>
+        </div>
+        <div class="about-links">
+          <a class="about-link" href="https://www.behance.net/62364fa0" target="_blank" rel="noopener">
+            <svg class="about-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="6" width="20" height="12" rx="1"/><path d="M8 12h8M12 8v8"/></svg>
+            Behance 動態作品集
+            <span class="about-link-arrow">→</span>
+          </a>
+          <a class="about-link" href="https://www.instagram.com/baryochien/" target="_blank" rel="noopener">
+            <svg class="about-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            酒吧培訓拍攝企劃 @baryochien
+            <span class="about-link-arrow">→</span>
+          </a>
+          <a class="about-link" href="https://www.instagram.com/chien_sanyo/" target="_blank" rel="noopener">
+            <svg class="about-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            個人 IG @chien_sanyo
+            <span class="about-link-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Works Entrance Section ===== -->
+  <section class="works-section" id="works">
+    <div class="max-w">
+      <div class="works-intro reveal">
+        <p class="section-label">Portfolio</p>
+        <h2 class="section-title">作品集</h2>
+        <div class="section-divider"></div>
+        <p>從動態影片、短影音到平面攝影，涵蓋酒類、產品、品牌形象、活動紀錄等多元類型。</p>
+      </div>
+      <div class="works-grid">
+        <!-- Motion -->
+        <a href="motion.html" class="work-category-card reveal reveal-delay-1">
+          <img src="images/cover-alcohol.jpg" alt="動態作品">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-info">
+            <p class="label">Motion Works</p>
+            <h3>動態作品</h3>
+            <p class="count">6 個分類</p>
+          </div>
+        </a>
+        <!-- Short Video -->
+        <a href="short.html" class="work-category-card reveal reveal-delay-2">
+          <img src="images/cover-mv.jpg" alt="短影音作品">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-info">
+            <p class="label">Short Video</p>
+            <h3>短影音作品</h3>
+            <p class="count">6 個分類</p>
+          </div>
+        </a>
+        <!-- Print -->
+        <a href="print.html" class="work-category-card reveal reveal-delay-3">
+          <img src="images/cover-product.jpg" alt="平面作品">
+          <div class="work-card-overlay"></div>
+          <div class="work-card-info">
+            <p class="label">Photography</p>
+            <h3>平面作品</h3>
+            <p class="count">4 個分類</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner reveal">
+      <p class="section-label">Contact</p>
+      <h2>合作洽詢</h2>
+      <div class="section-divider" style="margin: 1.5rem auto;"></div>
+      <p>無論是品牌影像、產品攝影、活動紀錄或短影音製作，<br/>歡迎透過以下管道與我聯繫。</p>
+      <div class="contact-links">
+        <a href="https://www.behance.net/62364fa0" target="_blank" rel="noopener" class="contact-link-btn">
+          Behance 作品集
+        </a>
+        <a href="https://www.instagram.com/baryochien/" target="_blank" rel="noopener" class="contact-link-btn">
+          @baryochien
+        </a>
+        <a href="https://www.instagram.com/chien_sanyo/" target="_blank" rel="noopener" class="contact-link-btn">
+          @chien_sanyo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-logo">謙謙影像</div>
+    <p class="footer-copy">© 2024 Wei Yu-Chien · All Rights Reserved</p>
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+  <script>
+    /* --- Nav scroll --- */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    /* --- Hamburger --- */
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    const mobileClose = document.getElementById('mobileClose');
+    hamburger.addEventListener('click', () => mobileNav.classList.add('open'));
+    mobileClose.addEventListener('click', closeMobileNav);
+    function closeMobileNav() { mobileNav.classList.remove('open'); }
+
+    /* --- Scroll Reveal --- */
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    /* --- Smooth anchor scroll for CTA --- */
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
